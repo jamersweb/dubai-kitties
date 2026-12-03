@@ -9,3 +9,10 @@
         overflow-x: hidden;
     }
 }
+
+/* Book page: show the whole video when it is played full screen */
+.book-video:fullscreen,
+.book-video:-webkit-full-screen {
+    object-fit: contain !important;
+    background: #000;
+}

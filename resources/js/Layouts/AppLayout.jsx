@@ -11,6 +11,7 @@ const Logo = () => (
 
 const navItems = [
     { name: "Home", href: "/" },
+    { name: "My Book", href: "/book" },
     { name: "About Us", href: "/about-us" },
     { name: "Our Story", href: "/our-story" },
     { name: "Adopt", href: "/adopt" },
@@ -536,6 +537,14 @@ export default function AppLayout({ children, currentPath }) {
                                         className="text-gray-500 transition hover:text-[#f07b61]"
                                     >
                                         Our Story
+                                    </Link>
+                                </li>
+                                <li>
+                                    <Link
+                                        href="/book"
+                                        className="text-gray-500 transition hover:text-[#f07b61]"
+                                    >
+                                        The Book
                                     </Link>
                                 </li>
                             </ul>

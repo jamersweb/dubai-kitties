@@ -72,6 +72,24 @@ Route::get('/our-story', function () {
     return Inertia::render('OurStory');
 });
 
+Route::get('/book', function () {
+    $availableCats = collect();
+    if (Schema::hasTable('cats')) {
+        $availableCats = Cat::query()
+            ->with(['categories', 'images'])
+            ->where('status', 'available')
+            ->latest()
+            ->take(4)
+            ->get()
+            ->map(fn (Cat $cat) => mapCatCardData($cat))
+            ->values();
+    }
+
+    return Inertia::render('Book', [
+        'availableCats' => $availableCats,
+    ]);
+})->name('book');
+
 Route::get('/gallery', function () {
     $galleryImages = collect();
     $galleryTypes = GalleryImage::TYPES;
