@@ -359,14 +359,7 @@ export default function Book({ availableCats = [] }) {
                             <a href={BOOK_URL} target="_blank" rel="noopener" className={primaryBtn}>
                                 Get the book
                             </a>
-                            <a
-                                href="#teachers"
-                                className="inline-block rounded-full bg-white px-[30px] py-[15px] text-[15px] font-bold text-[#111]"
-                            >
-                                Teachers, start here
-                            </a>
                         </div>
-                        <p className="text-sm text-gray-500">Hardcover, paperback and Kindle · 10 short chapters · Written by Dina Taji</p>
                     </div>
                     <div className="flex min-w-0 flex-[1.4_1_560px] flex-wrap items-center justify-center gap-6">
                         <img
